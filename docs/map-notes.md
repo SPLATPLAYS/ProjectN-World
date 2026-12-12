@@ -31,11 +31,34 @@ The existing ProjectN test data uses:
 
 That data is test-only and will be replaced by the Nirn world.
 
+## Region map
+
+Daggerfall-style worlds need a region index for every map pixel, not text
+labels. The runtime reads the region index, then looks up the region name and
+metadata.
+
+The labelled reference image is useful for extracting names, but it is not the
+runtime map. We need a table like:
+
+```json
+{
+  "id": 0,
+  "name": "Daggerfall",
+  "color": "#ff0000",
+  "province": "High Rock",
+  "race": "Breton",
+  "temple": 0,
+  "borders": [1, 2, 3]
+}
+```
+
+The build step then writes each region ID into the encoded `politic_*` tiles.
+
 ## Still missing
 
 - Heightmap at 15040×8000.
 - Climate colour-to-value mapping.
-- Political colour-to-region mapping.
+- Political colour-to-region mapping and full region list.
 - Meaning of the red lines (rivers, roads, or borders).
 
 ## Planned pipeline
