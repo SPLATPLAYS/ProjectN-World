@@ -65,6 +65,27 @@ color,climate
 #c892ff,Mountain
 ```
 
+## Making a legend without an existing one
+
+Run:
+
+```bash
+python3 tools/make_legend_sheet.py
+```
+
+This writes:
+
+```text
+work/legend_sheets/political_swatches.png
+work/legend_sheets/political_legend.csv
+work/legend_sheets/climate_swatches.png
+work/legend_sheets/climate_legend.csv
+```
+
+Each CSV row already contains the swatch ID, hex colour, and pixel count.
+Fill in the `name`/`province` or `climate` column and send the CSV back.
+The swatch image is only a visual reference; the CSV is the actual legend.
+
 ## What happens next
 
 The import tool:
