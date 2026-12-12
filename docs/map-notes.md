@@ -4,8 +4,11 @@
 
 - Political: `source/political/new_political.png`, 15000×8000 RGBA
 - Climate: `source/climate/New_Biomes.png`, 15000×8000 RGBA
+- Heightmap: `source/heightmap/HoN_Tamriel_v3.png`, 15000×8000 RGBA
 
-Both maps use white as the background/water. Their land masks overlap by approximately 99.3%, so they are treated as an aligned pair.
+The heightmap uses RGB grayscale for elevation and alpha for the land mask. Its land mask overlaps the political map by approximately 99.2%, so all three are treated as an aligned set.
+
+Height values should be preserved rather than normalised to the full 0–255 range, so mountains keep their intended absolute height. The taller terrain limit belongs to the engine, not the source image.
 
 ## Runtime world size
 

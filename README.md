@@ -10,6 +10,7 @@ This repo holds the editable world source. The game does **not** read these file
 |---|---:|---|
 | `source/political/new_political.png` | 15000×8000 | Political regions |
 | `source/climate/New_Biomes.png` | 15000×8000 | Climate / biomes |
+| `source/heightmap/HoN_Tamriel_v3.png` | 15000×8000 | Heightmap |
 | `source/reference/new_political_with_labels.png` | 15000×8000 | Reference only; region names overlaid |
 
 The two maps are aligned to the same canvas. Their land masks overlap by about 99.3%.
