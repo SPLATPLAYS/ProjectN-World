@@ -14,7 +14,7 @@ paint the map in any image editor
 
 ## Image requirements
 
-- Canvas: `15000 x 8000`
+- Canvas: `6460 x 4992` (build pads to `6464 x 4992`)
 - Format: PNG, RGBA
 - Background/ocean: white (`#ffffff`)
 - No labels, text, borders, or annotations in the runtime map
@@ -65,6 +65,17 @@ color,climate
 #c892ff,Mountain
 ```
 
+## Heightmap
+
+- Canvas: `6460 x 4992` (build pads to `6464 x 4992`)
+- Format: PNG, RGBA
+- RGB: greyscale elevation (`0` is ocean)
+- Alpha: land mask (`0` ocean, `255` land)
+
+Keep the same vertical scale between edits. The importer preserves source
+elevations by default; use `--gamma`, `--scale`, or a 256-entry `--curve` image
+only when testing an intentional change to the mountain profile.
+
 ## Making a legend without an existing one
 
 Run:
@@ -90,7 +101,7 @@ The swatch image is only a visual reference; the CSV is the actual legend.
 
 The import tool:
 
-1. Pads the image to `15040 x 8000`.
+1. Pads the image to `6464 x 4992`.
 2. Maps each colour to its region ID or climate value.
 3. Splits the result into 64x64 tiles.
 4. Writes `politic_*` and `climate_*` tiles.

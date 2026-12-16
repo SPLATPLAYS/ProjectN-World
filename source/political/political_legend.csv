@@ -1,0 +1,372 @@
+id,color,pixels,name,province
+0,#42608e,24544,Daggerfall,High Rock
+1,#482168,19110,Wayrest,High Rock
+2,#f1b8a3,18237,Sentinel,Hammerfell
+3,#86aa26,41811,Rihad,Hammerfell
+4,#e3d4cf,10675,Stros M'Kai,Hammerfell
+5,#123628,11917,Orsinium,High Rock
+6,#c1556e,8773,Tulune,High Rock
+7,#e6a2e3,4558,Betony,High Rock
+8,#522eec,2589,Glenumbra Moors,High Rock
+9,#4b9b99,17535,Glenpoint,High Rock
+10,#c39982,12236,Northmoor,High Rock
+11,#6a2528,5457,Shalgora,High Rock
+12,#8b7a7a,23583,Ilessan Hills,High Rock
+13,#deff25,22619,Anticlere,High Rock
+14,#176246,15619,Daenia,High Rock
+15,#7ed3cb,15522,Ykalon,High Rock
+16,#e1b4d5,12692,Urvaius,High Rock
+17,#d99563,19185,Dwynnen,High Rock
+18,#dfe647,17936,Phrygias,High Rock
+19,#ffc400,4736,Camlorn,High Rock
+20,#7a90c1,22014,Cambray,High Rock
+21,#e2e9d8,3634,Fairtree,High Rock
+22,#4718d6,15962,Kambria,High Rock
+23,#a44500,5742,Wren,High Rock
+24,#96cd4b,9758,Trowbridge,High Rock
+25,#9b2348,9006,Balfiera,High Rock
+26,#fffcd9,8234,Bhoriane,High Rock
+27,#da3d70,9861,Koegria,High Rock
+28,#853436,19358,Corwitch,High Rock
+29,#718343,97560,Wrothgaria,High Rock
+30,#d0907e,9065,Alcaire,High Rock
+31,#ab64dc,8532,Menevia,High Rock
+32,#3af5e1,5807,Anith,High Rock
+33,#4e7e79,4555,Ylliolos,High Rock
+34,#4646e6,9041,Gavaudon,High Rock
+35,#649b87,2534,Forlorn,High Rock
+36,#4c032d,8858,Duncreigh,High Rock
+37,#a063d0,4494,Sensford,High Rock
+38,#bdaacd,10391,Umbington,High Rock
+39,#acd833,6313,Candlemass,High Rock
+40,#ee8518,7357,Calder,High Rock
+41,#72f8ff,41230,Frostbreak,High Rock
+42,#edac93,26592,Eyebright Feld,High Rock
+43,#c7c62a,9971,Granden Tor,High Rock
+44,#685858,67164,Rivenspire,High Rock
+45,#234a88,64264,Boralis,High Rock
+46,#956c6e,17606,Ain-Kolur,High Rock
+47,#225c5b,19187,Westmark Moor,High Rock
+48,#1d498d,48690,Morkul,High Rock
+49,#2d82d0,22831,Fharun,High Rock
+50,#5e1e85,53614,Western Reach,High Rock
+51,#afd2dd,18240,Glushun,High Rock
+52,#caf3ff,28320,Jehanna,High Rock
+53,#c7b6b1,8072,Cul Aloue,High Rock
+54,#9595ff,12028,Oloine,High Rock
+55,#5088ad,1953,Grayhome,High Rock
+56,#8672b1,24622,Halcyon,High Rock
+57,#2d325c,10441,Bjoulsae,High Rock
+58,#a34c9c,21415,The Systres,High Rock
+59,#c06d36,195,Cybiades,Hammerfell
+60,#12782d,10308,Myrkwasa,Hammerfell
+61,#21b84f,5604,Antiphyllos,Hammerfell
+62,#d75c36,17505,Ayasofya,Hammerfell
+63,#187b79,26835,Tigonus,Hammerfell
+64,#e0ba83,129921,Alik'r,Hammerfell
+65,#b2f9b7,4215,Kairo,Hammerfell
+66,#c56764,2355,Pothago,Hammerfell
+67,#4c4c4c,7545,Abibon-Gora,Hammerfell
+68,#8b8b8b,12597,Kelps Yat,Hammerfell
+69,#e9ec13,28560,Hegathe,Hammerfell
+70,#9b4d6a,10391,Nohotogrha,Hammerfell
+71,#200eea,6215,Qhalua,Hammerfell
+72,#aa595c,3621,Bergama,Hammerfell
+73,#d4fab4,4168,Santaki,Hammerfell
+74,#781f6a,97142,Dak'fron,Hammerfell
+75,#432f40,13855,Asakala,Hammerfell
+76,#a17b72,53718,Khefrem,Hammerfell
+77,#232118,74799,Hew's Bane,Hammerfell
+78,#df7d4e,11495,Irk,Hammerfell
+79,#3f0636,8851,Balhar,Hammerfell
+80,#ff37cb,13053,Maeem,Hammerfell
+81,#dce7ff,8652,Numaneh,Hammerfell
+82,#8162c4,14977,Rimfarlin,Hammerfell
+83,#ff505b,27350,Tark,Hammerfell
+84,#463543,77133,Dragontail,Hammerfell
+85,#3dd1c3,10742,Lainlyn,Hammerfell
+86,#371c2a,5145,Kozanset,Hammerfell
+87,#fd510a,30934,Totambu,Hammerfell
+88,#cad9e6,9674,Satakalaam,Hammerfell
+89,#497b7a,12350,Mournoth,Hammerfell
+90,#131010,11328,Ephesus,Hammerfell
+91,#ff3029,38617,Bangkorai,Hammerfell
+92,#ff8994,25356,Lemdazi,Hammerfell
+93,#8b1e1b,55857,Sunforge,Hammerfell
+94,#5844aa,18058,Ewado,Hammerfell
+95,#a18889,19822,Dragonfields,Hammerfell
+96,#dababa,6362,Bend'r-Mahk,Hammerfell
+97,#106260,132832,Craglorn,Hammerfell
+98,#be5068,23882,Bazidir,Hammerfell
+99,#c45245,18125,Ngontha,Hammerfell
+100,#9b3e3c,21294,Belkarth,Hammerfell
+101,#740500,19582,Elinhir,Hammerfell
+102,#8e72a4,94413,Zareth M'Kai,Hammerfell
+103,#ed9c7f,35949,Taneth,Hammerfell
+104,#ae7572,22200,Ros,Hammerfell
+105,#a74f8f,6816,Chase,Hammerfell
+106,#ff3671,21832,Babnab,Hammerfell
+107,#7c8f48,12553,Nombaje,Hammerfell
+108,#b4a0a0,111711,Dragonteeth,Hammerfell
+109,#705f7d,20605,Miran,Hammerfell
+110,#d9c3ff,14291,Tahud,Hammerfell
+111,#78b1b0,16200,Masri,Hammerfell
+112,#f0d8dc,19651,Glessa,Hammerfell
+113,#f98c3d,19240,Ichidag,Hammerfell
+114,#d59b70,5406,Hallen,Hammerfell
+115,#58a458,12302,Iskour,Hammerfell
+116,#749b8d,23539,Granitsta,Hammerfell
+117,#212a39,13254,Danobia,Hammerfell
+118,#b39147,10680,Behr,Hammerfell
+119,#00ffff,17947,Abec,Hammerfell
+120,#037876,22024,Helland,Hammerfell
+121,#20ae4a,11043,Natedan,Hammerfell
+122,#9ccd8c,2832,Azif,Hammerfell
+123,#f0f550,9295,Corten Mont,Hammerfell
+124,#319b74,19242,Hareem,Hammerfell
+125,#94484c,7223,Stonemoor,Hammerfell
+126,#820b13,11850,Ragath,Hammerfell
+127,#9b8569,9968,Herne,Hammerfell
+128,#fff1df,7176,Cespar,Hammerfell
+129,#242452,585,Pankor,Hammerfell
+130,#a19a42,3607,The Chain,Hammerfell
+131,#42b053,262599,Region 131,Unknown
+132,#183127,241567,Region 132,Unknown
+133,#d6ea68,239494,Region 133,Unknown
+134,#af6edd,223421,Region 134,Unknown
+135,#2c7774,218318,Region 135,Unknown
+136,#ffcba5,210806,Region 136,Unknown
+137,#dfd5e6,200825,Region 137,Unknown
+138,#034029,200590,Region 138,Unknown
+139,#6e9fed,193820,Region 139,Unknown
+140,#0065ff,184265,Region 140,Unknown
+141,#c3caff,169492,Region 141,Unknown
+142,#9b9393,167968,Region 142,Unknown
+143,#3b5f52,165760,Region 143,Unknown
+144,#879583,149738,Region 144,Unknown
+145,#a13177,137112,Region 145,Unknown
+146,#d52119,136034,Region 146,Unknown
+147,#bdc332,134300,Region 147,Unknown
+148,#5a6541,132981,Region 148,Unknown
+149,#dcdbcf,129954,Region 149,Unknown
+150,#4e575f,128598,Region 150,Unknown
+151,#d8e9e0,124863,Region 151,Unknown
+152,#db5e4d,119456,Region 152,Unknown
+153,#37393c,117898,Region 153,Unknown
+154,#183429,109283,Region 154,Unknown
+155,#9bbdb0,108463,Region 155,Unknown
+156,#0a9590,102911,Region 156,Unknown
+157,#542e88,100826,Region 157,Unknown
+158,#92658b,100591,Region 158,Unknown
+159,#9dbaa5,99676,Region 159,Unknown
+160,#a1928e,97928,Region 160,Unknown
+161,#682850,97350,Region 161,Unknown
+162,#dd096c,95500,Region 162,Unknown
+163,#478034,94350,Region 163,Unknown
+164,#acdb9d,91760,Region 164,Unknown
+165,#69d3b2,91262,Region 165,Unknown
+166,#7bb4ae,88044,Region 166,Unknown
+167,#c2d398,86413,Region 167,Unknown
+168,#56a185,86099,Region 168,Unknown
+169,#6c6666,85750,Region 169,Unknown
+170,#375553,84897,Region 170,Unknown
+171,#41862b,82330,Region 171,Unknown
+172,#b1d3d1,81822,Region 172,Unknown
+173,#0e0eed,81818,Region 173,Unknown
+174,#b72129,80759,Region 174,Unknown
+175,#00a9a6,80215,Region 175,Unknown
+176,#768c8b,79553,Region 176,Unknown
+177,#ff7d80,77617,Region 177,Unknown
+178,#877f91,76016,Region 178,Unknown
+179,#0b593d,74965,Region 179,Unknown
+180,#dabacb,74319,Region 180,Unknown
+181,#c7e476,73866,Region 181,Unknown
+182,#57b799,71266,Region 182,Unknown
+183,#fff68a,71008,Region 183,Unknown
+184,#003565,68070,Region 184,Unknown
+185,#464646,67666,Region 185,Unknown
+186,#708638,66470,Region 186,Unknown
+187,#a40700,66224,Region 187,Unknown
+188,#bdaba0,65216,Region 188,Unknown
+189,#554838,64954,Region 189,Unknown
+190,#57740a,63733,Region 190,Unknown
+191,#c48c66,63365,Region 191,Unknown
+192,#486258,62147,Region 192,Unknown
+193,#c2d29b,61398,Region 193,Unknown
+194,#2f7807,60553,Region 194,Unknown
+195,#adc370,59635,Region 195,Unknown
+196,#4ce1dc,57951,Region 196,Unknown
+197,#009e2f,57129,Region 197,Unknown
+198,#35ba0b,56069,Region 198,Unknown
+199,#117573,55974,Region 199,Unknown
+200,#4b7b89,55737,Region 200,Unknown
+201,#d07735,54234,Region 201,Unknown
+202,#1a1515,53864,Region 202,Unknown
+203,#bcd8dd,53659,Region 203,Unknown
+204,#ddc097,53292,Region 204,Unknown
+205,#6a9e59,52514,Region 205,Unknown
+206,#7d7dc6,52050,Region 206,Unknown
+207,#4e5c49,51935,Region 207,Unknown
+208,#983e6e,51803,Region 208,Unknown
+209,#4b4562,51759,Region 209,Unknown
+210,#323629,50799,Region 210,Unknown
+211,#22402b,50021,Region 211,Unknown
+212,#5f0f0f,49770,Region 212,Unknown
+213,#e99f6c,48562,Region 213,Unknown
+214,#e916e2,48398,Region 214,Unknown
+215,#779e87,47808,Region 215,Unknown
+216,#74772c,47119,Region 216,Unknown
+217,#85a5c3,46342,Region 217,Unknown
+218,#64a1ff,46291,Region 218,Unknown
+219,#72a9b1,45912,Region 219,Unknown
+220,#28946c,45692,Region 220,Unknown
+221,#24395c,44452,Region 221,Unknown
+222,#0c4644,44293,Region 222,Unknown
+223,#d3c4c4,44266,Region 223,Unknown
+224,#c8f150,42889,Region 224,Unknown
+225,#68584e,42877,Region 225,Unknown
+226,#dbd269,42516,Region 226,Unknown
+227,#96c60b,40655,Region 227,Unknown
+228,#fff9af,39107,Region 228,Unknown
+229,#7ab49f,39104,Region 229,Unknown
+230,#c892ff,39028,Region 230,Unknown
+231,#8c2b27,38597,Region 231,Unknown
+232,#d36234,38383,Region 232,Unknown
+233,#0f69f0,37548,Region 233,Unknown
+234,#e3c038,37446,Region 234,Unknown
+235,#fc8f41,36319,Region 235,Unknown
+236,#565953,36317,Region 236,Unknown
+237,#821442,35552,Region 237,Unknown
+238,#a79d33,35531,Region 238,Unknown
+239,#29d795,35461,Region 239,Unknown
+240,#d0bcc6,35302,Region 240,Unknown
+241,#dfe700,35186,Region 241,Unknown
+242,#d7b032,35117,Region 242,Unknown
+243,#c7dec5,34433,Region 243,Unknown
+244,#b72a26,34029,Region 244,Unknown
+245,#7ebdb6,33474,Region 245,Unknown
+246,#202020,33262,Region 246,Unknown
+247,#a1a1f9,33202,Region 247,Unknown
+248,#f3db9f,32956,Region 248,Unknown
+249,#0b6488,31399,Region 249,Unknown
+250,#394c33,30671,Region 250,Unknown
+251,#559568,30581,Region 251,Unknown
+252,#2d318e,30527,Region 252,Unknown
+253,#e19761,30227,Region 253,Unknown
+254,#987374,29840,Region 254,Unknown
+255,#69742e,29503,Region 255,Unknown
+256,#116c6a,29053,Region 256,Unknown
+257,#65282a,28253,Region 257,Unknown
+258,#91a16a,27690,Region 258,Unknown
+259,#619292,27688,Region 259,Unknown
+260,#b18f25,27686,Region 260,Unknown
+261,#4c75b7,27573,Region 261,Unknown
+262,#737d58,27438,Region 262,Unknown
+263,#ca8d7d,27417,Region 263,Unknown
+264,#96b6ff,27348,Region 264,Unknown
+265,#e9b716,26838,Region 265,Unknown
+266,#ae8580,26400,Region 266,Unknown
+267,#b13f86,25729,Region 267,Unknown
+268,#70b4f0,25182,Region 268,Unknown
+269,#aa0e08,24925,Region 269,Unknown
+270,#2d75b7,24829,Region 270,Unknown
+271,#dd625e,24586,Region 271,Unknown
+272,#65c347,24301,Region 272,Unknown
+273,#9292e6,23871,Region 273,Unknown
+274,#fc676b,23432,Region 274,Unknown
+275,#4f0300,23154,Region 275,Unknown
+276,#9e7cb7,23100,Region 276,Unknown
+277,#e4c870,22765,Region 277,Unknown
+278,#6c2c26,22741,Region 278,Unknown
+279,#cda8a0,22641,Region 279,Unknown
+280,#ff8325,21463,Region 280,Unknown
+281,#142c52,21400,Region 281,Unknown
+282,#c01d1d,21092,Region 282,Unknown
+283,#ead900,20606,Region 283,Unknown
+284,#83746a,20345,Region 284,Unknown
+285,#cadad1,20065,Region 285,Unknown
+286,#ffca25,20058,Region 286,Unknown
+287,#9b5779,20016,Region 287,Unknown
+288,#962229,20015,Region 288,Unknown
+289,#6997e3,19509,Region 289,Unknown
+290,#b7aaa5,18906,Region 290,Unknown
+291,#fc1c67,18238,Region 291,Unknown
+292,#762477,18108,Region 292,Unknown
+293,#e60606,18105,Region 293,Unknown
+294,#a6c750,17930,Region 294,Unknown
+295,#918d8d,17899,Region 295,Unknown
+296,#307a5f,17582,Region 296,Unknown
+297,#88cde3,17518,Region 297,Unknown
+298,#9fbd54,17038,Region 298,Unknown
+299,#4d0a7d,16966,Region 299,Unknown
+300,#cccccc,16891,Region 300,Unknown
+301,#ffffff,16323,Region 301,Unknown
+302,#9a9a9a,16247,Region 302,Unknown
+303,#007b79,15834,Region 303,Unknown
+304,#b33f89,15569,Region 304,Unknown
+305,#cc5d5d,15465,Region 305,Unknown
+306,#edb5e4,15435,Region 306,Unknown
+307,#594142,15381,Region 307,Unknown
+308,#ff03ff,15374,Region 308,Unknown
+309,#c0904a,15366,Region 309,Unknown
+310,#ba1038,15250,Region 310,Unknown
+311,#66a466,15121,Region 311,Unknown
+312,#adae31,14917,Region 312,Unknown
+313,#d59bba,14898,Region 313,Unknown
+314,#94868f,14682,Region 314,Unknown
+315,#f77022,14665,Region 315,Unknown
+316,#8ee5ff,14638,Region 316,Unknown
+317,#01ca7f,14550,Region 317,Unknown
+318,#ba4032,13867,Region 318,Unknown
+319,#e21254,13766,Region 319,Unknown
+320,#1e7a39,13645,Region 320,Unknown
+321,#d5cf9b,13555,Region 321,Unknown
+322,#e3595d,13311,Region 322,Unknown
+323,#4f508f,12777,Region 323,Unknown
+324,#afb187,12750,Region 324,Unknown
+325,#00667b,12735,Region 325,Unknown
+326,#9b5380,12222,Region 326,Unknown
+327,#0068c6,12183,Region 327,Unknown
+328,#b12923,11681,Region 328,Unknown
+329,#7b6889,11541,Region 329,Unknown
+330,#bcfd00,11351,Region 330,Unknown
+331,#edd6e9,11344,Region 331,Unknown
+332,#5efc5e,10291,Region 332,Unknown
+333,#f98a63,10108,Region 333,Unknown
+334,#cc5448,10055,Region 334,Unknown
+335,#c70f25,10053,Region 335,Unknown
+336,#895d3d,9639,Region 336,Unknown
+337,#9d2b96,9364,Region 337,Unknown
+338,#682a5e,9166,Region 338,Unknown
+339,#00a8ff,9021,Region 339,Unknown
+340,#f1a570,8743,Region 340,Unknown
+341,#e626c8,8491,Region 341,Unknown
+342,#656565,8412,Region 342,Unknown
+343,#e7b3b3,8235,Region 343,Unknown
+344,#8a0b75,7587,Region 344,Unknown
+345,#7c18c3,6715,Region 345,Unknown
+346,#2e0f29,6566,Region 346,Unknown
+347,#d4d58c,6298,Region 347,Unknown
+348,#892fab,6266,Region 348,Unknown
+349,#7c156d,5748,Region 349,Unknown
+350,#05f1a0,5689,Region 350,Unknown
+351,#fff144,5642,Region 351,Unknown
+352,#08367e,5626,Region 352,Unknown
+353,#0000ff,4234,Region 353,Unknown
+354,#bcc303,4139,Region 354,Unknown
+355,#3c495f,4132,Region 355,Unknown
+356,#29bb9e,4129,Region 356,Unknown
+357,#568add,3951,Region 357,Unknown
+358,#f259ea,3725,Region 358,Unknown
+359,#c92e27,2654,Region 359,Unknown
+360,#3b472a,2233,Region 360,Unknown
+361,#b7215a,1356,Region 361,Unknown
+362,#49d11d,1154,Region 362,Unknown
+363,#ff00ff,1023,Region 363,Unknown
+364,#8f9db7,776,Region 364,Unknown
+365,#fed69a,375,Region 365,Unknown
+366,#e9cfdd,179,Region 366,Unknown
+367,#000000,50,Region 367,Unknown
+368,#566881,39,Region 368,Unknown
+369,#0056a4,2,Region 369,Unknown
+370,#595eff,1,Region 370,Unknown

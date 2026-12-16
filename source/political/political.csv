@@ -1,0 +1,132 @@
+id,color,pixels,name,province
+0,#42608e,23972,Daggerfall,High Rock
+1,#482168,20009,Wayrest,High Rock
+2,#f1b8a3,17876,Sentinel,Hammerfell
+3,#86aa26,41163,Rihad,Hammerfell
+4,#e3d4cf,10345,Stros M'Kai,Hammerfell
+5,#123628,11685,Orsinium,High Rock
+6,#c1556e,8530,Tulune,High Rock
+7,#e6a2e3,4385,Betony,High Rock
+8,#522eec,2434,Glenumbra Moors,High Rock
+9,#4b9b99,17209,Glenpoint,High Rock
+10,#c39982,11848,Northmoor,High Rock
+11,#6a2528,5227,Shalgora,High Rock
+12,#8b7a7a,23088,Ilessan Hills,High Rock
+13,#deff25,21676,Anticlere,High Rock
+14,#176246,15312,Daenia,High Rock
+15,#7ed3cb,15518,Ykalon,High Rock
+16,#e1b4d5,12691,Urvaius,High Rock
+17,#d99563,14539,Dwynnen,High Rock
+18,#dfe647,17936,Phrygias,High Rock
+19,#ffc400,4735,Camlorn,High Rock
+20,#7a90c1,21540,Cambray,High Rock
+21,#e2e9d8,3634,Fairtree,High Rock
+22,#4718d6,15962,Kambria,High Rock
+23,#a44500,5742,Wren,High Rock
+24,#96cd4b,9758,Trowbridge,High Rock
+25,#9b2348,9006,Balfiera,High Rock
+26,#fffcd9,8234,Bhoriane,High Rock
+27,#da3d70,9861,Koegria,High Rock
+28,#853436,19358,Corwitch,High Rock
+29,#718343,96357,Wrothgaria,High Rock
+30,#d0907e,9065,Alcaire,High Rock
+31,#ab64dc,8532,Menevia,High Rock
+32,#3af5e1,5603,Anith,High Rock
+33,#4e7e79,4555,Ylliolos,High Rock
+34,#4646e6,10442,Gavaudon,High Rock
+35,#649b87,3576,Forlorn,High Rock
+36,#4c032d,9663,Duncreigh,High Rock
+37,#a063d0,4494,Sensford,High Rock
+38,#bdaacd,12393,Umbington,High Rock
+39,#acd833,7577,Candlemass,High Rock
+40,#ee8518,8349,Calder,High Rock
+41,#72f8ff,41235,Frostbreak,High Rock
+42,#edac93,26592,Eyebright Feld,High Rock
+43,#c7c62a,9971,Granden Tor,High Rock
+44,#685858,67164,Rivenspire,High Rock
+45,#234a88,63071,Boralis,High Rock
+46,#956c6e,17606,Ain-Kolur,High Rock
+47,#225c5b,19187,Westmark Moor,High Rock
+48,#1d498d,47982,Morkul,High Rock
+49,#2d82d0,22831,Fharun,High Rock
+50,#5e1e85,53614,Western Reach,High Rock
+51,#afd2dd,18240,Glushun,High Rock
+52,#caf3ff,28319,Jehanna,High Rock
+53,#c7b6b1,8072,Cul Aloue,High Rock
+54,#9595ff,12024,Oloine,High Rock
+55,#5088ad,1949,Grayhome,High Rock
+56,#8672b1,24621,Halcyon,High Rock
+57,#2d325c,12987,Bjoulsae,High Rock
+58,#a34c9c,21414,The Systres,High Rock
+59,#c06d36,195,Cybiades,Hammerfell
+60,#12782d,10304,Myrkwasa,Hammerfell
+61,#21b84f,5602,Antiphyllos,Hammerfell
+62,#d75c36,17504,Ayasofya,Hammerfell
+63,#187b79,26834,Tigonus,Hammerfell
+64,#e0ba83,128218,Alik'r,Hammerfell
+65,#b2f9b7,4215,Kairo,Hammerfell
+66,#c56764,2355,Pothago,Hammerfell
+67,#4c4c4c,7544,Abibon-Gora,Hammerfell
+68,#8b8b8b,12597,Kelps Yat,Hammerfell
+69,#e9ec13,28560,Hegathe,Hammerfell
+70,#9b4d6a,10391,Nohotogrha,Hammerfell
+71,#200eea,6215,Qhalua,Hammerfell
+72,#aa595c,3621,Bergama,Hammerfell
+73,#d4fab4,4168,Santaki,Hammerfell
+74,#781f6a,96394,Dak'fron,Hammerfell
+75,#432f40,13854,Asakala,Hammerfell
+76,#a17b72,53715,Khefrem,Hammerfell
+77,#232118,73569,Hew's Bane,Hammerfell
+78,#df7d4e,11493,Irk,Hammerfell
+79,#3f0636,8851,Balhar,Hammerfell
+80,#ff37cb,13053,Maeem,Hammerfell
+81,#dce7ff,8652,Numaneh,Hammerfell
+82,#8162c4,14977,Rimfarlin,Hammerfell
+83,#ff505b,27350,Tark,Hammerfell
+84,#463543,77127,Dragontail,Hammerfell
+85,#3dd1c3,10909,Lainlyn,Hammerfell
+86,#371c2a,5144,Kozanset,Hammerfell
+87,#fd510a,30929,Totambu,Hammerfell
+88,#cad9e6,12458,Satakalaam,Hammerfell
+89,#497b7a,15597,Mournoth,Hammerfell
+90,#131010,11061,Ephesus,Hammerfell
+91,#ff3029,39224,Bangkorai,Hammerfell
+92,#ff8994,25356,Lemdazi,Hammerfell
+93,#8b1e1b,55334,Sunforge,Hammerfell
+94,#5844aa,18058,Ewado,Hammerfell
+95,#a18889,19822,Dragonfields,Hammerfell
+96,#dababa,6361,Bend'r-Mahk,Hammerfell
+97,#106260,132813,Craglorn,Hammerfell
+98,#be5068,23875,Bazidir,Hammerfell
+99,#c45245,18120,Ngontha,Hammerfell
+100,#9b3e3c,21920,Belkarth,Hammerfell
+101,#740500,19581,Elinhir,Hammerfell
+102,#8e72a4,93553,Zareth M'Kai,Hammerfell
+103,#ed9c7f,35942,Taneth,Hammerfell
+104,#ae7572,22197,Ros,Hammerfell
+105,#a74f8f,6596,Chase,Hammerfell
+106,#ff3671,21832,Babnab,Hammerfell
+107,#7c8f48,12553,Nombaje,Hammerfell
+108,#b4a0a0,111709,Dragonteeth,Hammerfell
+109,#705f7d,20603,Miran,Hammerfell
+110,#d9c3ff,14289,Tahud,Hammerfell
+111,#78b1b0,16198,Masri,Hammerfell
+112,#f0d8dc,19651,Glessa,Hammerfell
+113,#f98c3d,18818,Ichidag,Hammerfell
+114,#d59b70,5181,Hallen,Hammerfell
+115,#58a458,12299,Iskour,Hammerfell
+116,#749b8d,23533,Granitsta,Hammerfell
+117,#212a39,13251,Danobia,Hammerfell
+118,#b39147,10679,Behr,Hammerfell
+119,#00ffff,17946,Abec,Hammerfell
+120,#037876,22020,Helland,Hammerfell
+121,#20ae4a,11039,Natedan,Hammerfell
+122,#9ccd8c,2832,Azif,Hammerfell
+123,#f0f550,9293,Corten Mont,Hammerfell
+124,#319b74,19231,Hareem,Hammerfell
+125,#94484c,7223,Stonemoor,Hammerfell
+126,#820b13,11849,Ragath,Hammerfell
+127,#9b8569,9968,Herne,Hammerfell
+128,#fff1df,7176,Cespar,Hammerfell
+129,#242452,585,Pankor,Hammerfell
+130,#a19a42,3607,The Chain,Hammerfell
