@@ -10,11 +10,10 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-ROOT = Path(__file__).resolve().parents[1]
-TILES = ROOT / "work" / "maps_placeholder" / "Tiles"
-OUT = ROOT / "work" / "maps_placeholder" / "mapDict.json"
-TILE_X = 235
-TILE_Y = 125
+from world_config import MAP_OUT, TILE_X, TILE_Y
+
+TILES = MAP_OUT / "Tiles"
+OUT = MAP_OUT / "mapDict.json"
 
 
 def decode_region(r: int, g: int, b: int) -> int:
@@ -31,20 +30,23 @@ def decode_region(r: int, g: int, b: int) -> int:
 
 def main() -> None:
     regions: dict[int, set[int]] = defaultdict(set)
+    missing = 0
     for y in range(TILE_Y):
         for x in range(TILE_X):
             path = TILES / f"politic_{x}_{y}.png"
             if not path.is_file():
+                missing += 1
                 continue
             tile = np.asarray(Image.open(path).convert("RGBA"))
-            for color in np.unique(tile.reshape(-1, 4), axis=0):
+            opaque = tile[:, :, 3] > 0
+            colors = np.unique(tile[opaque].reshape(-1, 4), axis=0)
+            for color in colors:
                 region = decode_region(*map(int, color[:3]))
-                if region != 31:
-                    regions[region].add(x + y * TILE_X)
+                regions[region].add(x + y * TILE_X)
 
     payload = {str(region): sorted(tiles) for region, tiles in sorted(regions.items())}
     OUT.write_text(json.dumps(payload) + "\n")
-    print(f"Wrote {OUT} with {len(payload)} regions")
+    print(f"Wrote {OUT} with {len(payload)} regions; missing tiles={missing}")
 
 
 if __name__ == "__main__":

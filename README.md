@@ -2,16 +2,18 @@
 
 Source repository for the ProjectN world map.
 
-This repo holds the editable world source. The game does **not** read these files directly. A build step converts them into the runtime data under `ProjectN-AdditionalFiles/ARENA2/Maps`.
+This repo holds the editable world source. The game does **not** read these files directly. A build step converts them into runtime data under `ProjectN-FullData/GameFiles/ARENA2/Maps`.
 
 ## Current source maps
 
 | File | Size | Purpose |
 |---|---:|---|
-| `source/political/new_political.png` | 15000×8000 | Political regions |
-| `source/climate/New_Biomes.png` | 15000×8000 | Climate / biomes |
-| `source/heightmap/HoN_Tamriel_v3.png` | 15000×8000 | Heightmap |
-| `source/reference/new_political_with_labels.png` | 15000×8000 | Reference only; region names overlaid |
+| `source/political/new_political.png` | 6460×4992 | Political regions |
+| `source/climate/New_Biomes.png` | 6460×4992 | Climate / biomes |
+| `source/heightmap/HoN_Tamriel_v3.png` | 6460×4992 | Heightmap |
+| `source/political/political.csv` | — | Named High Rock / Hammerfell regions |
+| `source/political/political_legend.csv` | — | Full generated 371-colour political legend |
+| `source/climate/climate_legend.csv` | — | 9-colour biome legend |
 
 The two maps are aligned to the same canvas. Their land masks overlap by about 99.3%.
 
@@ -20,11 +22,11 @@ The two maps are aligned to the same canvas. Their land masks overlap by about 9
 Target runtime world size:
 
 ```text
-15040 × 8000 map pixels
-235 × 125 tiles of 64×64
+6464 × 4992 map pixels
+101 × 78 tiles of 64×64
 ```
 
-The source maps are 15000×8000, so the build pads 40 pixels of ocean on the right. This keeps the existing 64×64 tile system without changing tile dimensions.
+The source maps are 6460×4992, so the build pads 4 pixels of ocean on the right. This keeps the 64×64 tile system without changing tile dimensions.
 
 ## Layout
 
@@ -40,10 +42,32 @@ docs/             design notes
 
 ## Commands
 
-Generate padded 15040×8000 maps:
+Install the Python dependencies:
 
 ```bash
+python3 -m pip install -r requirements.txt
+```
+
+Generate the full legends and padded 6464×4992 political/climate maps:
+
+```bash
+python3 tools/generate_legends.py
 python3 tools/pad_maps.py
+```
+
+Build the heightmap preview, fill gaps, and write the combined map:
+
+```bash
+python3 tools/import_heightmap.py --preview-only
+```
+
+Generate political/climate tiles, the heightmap tiles, region lookup, and overviews:
+
+```bash
+python3 tools/import_maps.py
+python3 tools/import_heightmap.py --output work/maps_6464x4992/Tiles
+python3 tools/generate_region_tiles.py
+python3 tools/build_overviews.py
 ```
 
 Extract colour tables:
@@ -72,9 +96,11 @@ runtime `politic_*` tiles.
 
 ## Still needed
 
-- Heightmap at 15040×8000.
-- Climate colour legend.
-- Political region colour legend and full region list.
+- Names and metadata for the 240 generated placeholder political regions.
 - Confirmation of what the red lines represent.
+- A water mask for lakes and rivers above sea level.
 
-Until the heightmap exists, the runtime can use a generated placeholder heightmap derived from the land mask and climate zones.
+The heightmap build now fills enclosed holes and small coastal disagreements with
+the political map before writing tiles. The source elevation range is preserved
+by default; `--gamma`, `--scale`, and `--curve` can be used to test a stronger
+mountain profile without editing the source image.

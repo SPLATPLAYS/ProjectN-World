@@ -2,9 +2,9 @@
 
 ## Source maps
 
-- Political: `source/political/new_political.png`, 15000×8000 RGBA
-- Climate: `source/climate/New_Biomes.png`, 15000×8000 RGBA
-- Heightmap: `source/heightmap/HoN_Tamriel_v3.png`, 15000×8000 RGBA
+- Political: `source/political/new_political.png`, 6460×4992 RGBA
+- Climate: `source/climate/New_Biomes.png`, 6460×4992 RGBA
+- Heightmap: `source/heightmap/HoN_Tamriel_v3.png`, 6460×4992 RGBA
 
 The heightmap uses RGB grayscale for elevation and alpha for the land mask. Its land mask overlaps the political map by approximately 99.2%, so all three are treated as an aligned set.
 
@@ -15,24 +15,24 @@ Height values should be preserved rather than normalised to the full 0–255 ran
 Target:
 
 ```text
-15040 × 8000 map pixels
-235 × 125 tiles of 64×64
+6464 × 4992 map pixels
+101 × 78 tiles of 64×64
 ```
 
-The source is 15000 pixels wide. The build pads 40 pixels of ocean on the right so the world divides evenly into 64×64 tiles.
+The source is 6460 pixels wide. The build pads 4 pixels of ocean on the right so the world divides evenly into 64×64 tiles.
 
-This padding is a runtime chunking decision, not a map-content decision. The source maps remain 15000×8000.
+This padding is a runtime chunking decision, not a map-content decision. The source maps remain 6460×4992.
 
 ## Current test world
 
-The existing ProjectN test data uses:
+The current build target uses:
 
 ```text
-7680 × 6144 map pixels
-120 × 96 tiles
+6464 × 4992 map pixels
+101 × 78 tiles
 ```
 
-That data is test-only and will be replaced by the Nirn world.
+
 
 ## Region map
 
@@ -57,18 +57,27 @@ runtime map. We need a table like:
 
 The build step then writes each region ID into the encoded `politic_*` tiles.
 
+## Heightmap build
+
+`tools/import_heightmap.py` pads the 6460×4992 source to 6464×4992, fills
+enclosed holes, closes small coastal disagreements with the political map, and
+writes `woods`/`woodsLarge` tiles.
+
+The source heights are preserved by default. Use `--gamma`, `--scale`, or
+`--curve` while testing a stronger mountain profile. The generated combined map,
+stats, and shaded preview are written under `work/`.
+
 ## Still missing
 
-- Heightmap at 15040×8000.
-- Climate colour-to-value mapping.
-- Political colour-to-region mapping and full region list.
+- Names and metadata for the 240 generated placeholder political regions.
 - Meaning of the red lines (rivers, roads, or borders).
+- Separate water mask for lakes and rivers above sea level.
 
 ## Planned pipeline
 
 ```text
 source maps
-    -> pad to 15040×8000
+    -> pad to 6464×4992
     -> palette mapping
     -> generate politic_* and climate_* tiles
     -> generate placeholder heightmap (temporary)
