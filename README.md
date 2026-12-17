@@ -8,9 +8,9 @@ This repo holds the editable world source. The game does **not** read these file
 
 | File | Size | Purpose |
 |---|---:|---|
-| `source/political/new_political.png` | 6460×4992 | Political regions |
-| `source/climate/New_Biomes.png` | 6460×4992 | Climate / biomes |
-| `source/heightmap/HoN_Tamriel_v3.png` | 6460×4992 | Heightmap |
+| `source/political/new_political.png` | 27000×13500 | Political regions |
+| `source/climate/New_Biomes.png` | 27000×13500 | Climate / biomes |
+| `source/heightmap/HoN_Tamriel_v3.png` | 27000×13500 | Heightmap |
 | `source/political/political.csv` | — | Named High Rock / Hammerfell regions |
 | `source/political/political_legend.csv` | — | Full generated 371-colour political legend |
 | `source/climate/climate_legend.csv` | — | 9-colour biome legend |
@@ -22,11 +22,11 @@ The two maps are aligned to the same canvas. Their land masks overlap by about 9
 Target runtime world size:
 
 ```text
-6464 × 4992 map pixels
-101 × 78 tiles of 64×64
+27008 × 13504 map pixels
+422 × 211 tiles of 64×64
 ```
 
-The source maps are 6460×4992, so the build pads 4 pixels of ocean on the right. This keeps the 64×64 tile system without changing tile dimensions.
+The source maps are 27000×13500, so the build pads 8 pixels of ocean on the right. This keeps the 64×64 tile system without changing tile dimensions.
 
 ## Layout
 
@@ -48,7 +48,7 @@ Install the Python dependencies:
 python3 -m pip install -r requirements.txt
 ```
 
-Generate the full legends and padded 6464×4992 political/climate maps:
+Generate the full legends and padded 27008×13504 political/climate maps:
 
 ```bash
 python3 tools/generate_legends.py
@@ -65,7 +65,7 @@ Generate political/climate tiles, the heightmap tiles, region lookup, and overvi
 
 ```bash
 python3 tools/import_maps.py
-python3 tools/import_heightmap.py --output work/maps_6464x4992/Tiles
+python3 tools/import_heightmap.py --output work/maps_27008x13504/Tiles
 python3 tools/generate_region_tiles.py
 python3 tools/build_overviews.py
 ```

@@ -19,6 +19,7 @@ from PIL import Image
 from scipy import ndimage
 
 from world_config import (
+    BACKGROUND_COLOR,
     HEIGHTMAP,
     HEIGHTMAP_OUT,
     POLITICAL,
@@ -52,7 +53,11 @@ def load_source(source: Path) -> tuple[np.ndarray, np.ndarray]:
         raise SystemExit(f"{source} is {image.size}, expected {SOURCE_SIZE}")
 
     pixels = np.asarray(image)
-    return pixels[:, :, 0].copy(), pixels[:, :, 3].copy()
+    gray = pixels[:, :, 0].copy()
+    alpha = pixels[:, :, 3].copy()
+    if alpha.min() == 255:
+        alpha = np.where(gray > 3, 255, 0).astype(np.uint8)
+    return gray, alpha
 
 
 def load_political_mask(political: Path) -> np.ndarray | None:
@@ -66,7 +71,9 @@ def load_political_mask(political: Path) -> np.ndarray | None:
         return None
 
     pixels = np.asarray(image)
-    return pixels[:, :, 3] > ALPHA_LAND_THRESHOLD
+    rgb = pixels[:, :, :3]
+    background = np.all(rgb == np.array(BACKGROUND_COLOR, dtype=np.uint8), axis=2)
+    return (pixels[:, :, 3] > ALPHA_LAND_THRESHOLD) & ~background
 
 
 def fill_heightmap(
@@ -157,7 +164,7 @@ def pad_to_target(values: np.ndarray, fill: int = 0) -> np.ndarray:
     if values.shape != (SOURCE_SIZE[1], SOURCE_SIZE[0]):
         raise SystemExit(f"Unexpected map size {values.shape[1]}x{values.shape[0]}")
     padded = np.full((TARGET_SIZE[1], TARGET_SIZE[0]), fill, dtype=values.dtype)
-    padded[:, : SOURCE_SIZE[0]] = values
+    padded[: values.shape[0], : values.shape[1]] = values
     return padded
 
 

@@ -14,11 +14,15 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
+from world_config import BACKGROUND_COLOR
+
 Image.MAX_IMAGE_PIXELS = None
 
 ROOT = Path(__file__).resolve().parents[1]
 POLITICAL = ROOT / "source" / "political" / "new_political.png"
-POLITICAL_INPUT = ROOT / "source" / "political" / "political.csv"
+POLITICAL_INPUT = ROOT / "source" / "political" / "political_legend.csv"
+if not POLITICAL_INPUT.is_file():
+    POLITICAL_INPUT = ROOT / "source" / "political" / "political.csv"
 POLITICAL_OUT = ROOT / "source" / "political" / "political_legend.csv"
 BIOMES = ROOT / "source" / "climate" / "New_Biomes.png"
 CLIMATE_OUT = ROOT / "source" / "climate" / "climate_legend.csv"
@@ -44,8 +48,10 @@ def hex_color(rgb: tuple[int, int, int]) -> str:
 
 def opaque_colors(path: Path) -> tuple[np.ndarray, dict[tuple[int, int, int], int]]:
     pixels = np.asarray(Image.open(path).convert("RGBA"))
-    land = pixels[:, :, 3] > 127
-    colors = pixels[:, :, :3][land]
+    rgb = pixels[:, :, :3]
+    background = np.all(rgb == np.array(BACKGROUND_COLOR, dtype=np.uint8), axis=2)
+    land = (pixels[:, :, 3] > 127) & ~background
+    colors = rgb[land]
     unique, counts = np.unique(colors, axis=0, return_counts=True)
     result = {
         (int(c[0]), int(c[1]), int(c[2])): int(n)
@@ -66,7 +72,7 @@ def main() -> None:
             color = row["color"].lower()
             rgb = tuple(int(color[i : i + 2], 16) for i in (1, 3, 5))
             if rgb not in counts:
-                raise SystemExit(f"{color} from {POLITICAL_INPUT} is not in the image")
+                continue
             rows.append(
                 {
                     "id": rid,

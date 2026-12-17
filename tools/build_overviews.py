@@ -15,12 +15,12 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-from world_config import HEIGHTMAP_OUT, MAP_OUT, TARGET_SIZE, WORK
+from world_config import BACKGROUND_COLOR, HEIGHTMAP_OUT, MAP_OUT, TARGET_SIZE, WORK
 
 Image.MAX_IMAGE_PIXELS = None
 
 OUT = MAP_OUT / "Overviews"
-WIDTH = 1294
+WIDTH = 2000
 HEIGHT = 1000
 
 
@@ -80,12 +80,13 @@ def encode_politic(values: np.ndarray, water: np.ndarray) -> np.ndarray:
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
 
-    political = np.asarray(Image.open(WORK / "political_6464x4992.png").convert("RGBA"))
+    political = np.asarray(Image.open(WORK / "political_27008x13504.png").convert("RGBA"))
     political_colors = load_legend(
         WORK.parent / "source" / "political" / "political_legend.csv", "id"
     )
     political_ids = map_colors(political, political_colors, 0)
-    political_water = political[:, :, 3] == 0
+    background = np.all(political[:, :, :3] == np.array(BACKGROUND_COLOR, dtype=np.uint8), axis=2)
+    political_water = (political[:, :, 3] == 0) | background
     political_small = resize_values(political_ids, "L", 0)
     political_water_small = np.asarray(
         Image.fromarray(political_water.astype(np.uint8) * 255, mode="L").resize(
@@ -96,12 +97,13 @@ def main() -> None:
         OUT / "overview_politic.png"
     )
 
-    climate = np.asarray(Image.open(WORK / "climate_6464x4992.png").convert("RGBA"))
+    climate = np.asarray(Image.open(WORK / "climate_27008x13504.png").convert("RGBA"))
     climate_colors = load_legend(
         WORK.parent / "source" / "climate" / "climate_legend.csv", "value"
     )
     climate_values = map_colors(climate, climate_colors, 223)
-    climate_water = climate[:, :, 3] == 0
+    background = np.all(climate[:, :, :3] == np.array(BACKGROUND_COLOR, dtype=np.uint8), axis=2)
+    climate_water = (climate[:, :, 3] == 0) | background
     climate_values[climate_water] = 223
     climate_small = resize_values(climate_values, "L", 223)
     Image.fromarray(climate_small, mode="L").save(OUT / "overview_climate.png")

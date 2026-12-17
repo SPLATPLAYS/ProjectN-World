@@ -26,7 +26,7 @@ id,color,pixels,name,province
 24,#96cd4b,9758,Trowbridge,High Rock
 25,#9b2348,9006,Balfiera,High Rock
 26,#fffcd9,8234,Bhoriane,High Rock
-27,#da3d70,9861,Koegria,High Rock
+27,#da3d70,9600,Koegria,High Rock
 28,#853436,19358,Corwitch,High Rock
 29,#718343,97560,Wrothgaria,High Rock
 30,#d0907e,9065,Alcaire,High Rock
@@ -63,7 +63,7 @@ id,color,pixels,name,province
 61,#21b84f,5604,Antiphyllos,Hammerfell
 62,#d75c36,17505,Ayasofya,Hammerfell
 63,#187b79,26835,Tigonus,Hammerfell
-64,#e0ba83,129921,Alik'r,Hammerfell
+64,#e0ba83,130291,Alik'r,Hammerfell
 65,#b2f9b7,4215,Kairo,Hammerfell
 66,#c56764,2355,Pothago,Hammerfell
 67,#4c4c4c,7545,Abibon-Gora,Hammerfell
@@ -364,7 +364,7 @@ id,color,pixels,name,province
 362,#49d11d,1154,Region 362,Unknown
 363,#ff00ff,1023,Region 363,Unknown
 364,#8f9db7,776,Region 364,Unknown
-365,#fed69a,375,Region 365,Unknown
+365,#fed69a,5,Region 365,Unknown
 366,#e9cfdd,179,Region 366,Unknown
 367,#000000,50,Region 367,Unknown
 368,#566881,39,Region 368,Unknown

@@ -14,7 +14,7 @@ paint the map in any image editor
 
 ## Image requirements
 
-- Canvas: `6460 x 4992` (build pads to `6464 x 4992`)
+- Canvas: `27000 x 13500` (build pads to `27008 x 13504`)
 - Format: PNG, RGBA
 - Background/ocean: white (`#ffffff`)
 - No labels, text, borders, or annotations in the runtime map
@@ -67,7 +67,7 @@ color,climate
 
 ## Heightmap
 
-- Canvas: `6460 x 4992` (build pads to `6464 x 4992`)
+- Canvas: `27000 x 13500` (build pads to `27008 x 13504`)
 - Format: PNG, RGBA
 - RGB: greyscale elevation (`0` is ocean)
 - Alpha: land mask (`0` ocean, `255` land)
@@ -101,7 +101,7 @@ The swatch image is only a visual reference; the CSV is the actual legend.
 
 The import tool:
 
-1. Pads the image to `6464 x 4992`.
+1. Pads the image to `27008 x 13504`.
 2. Maps each colour to its region ID or climate value.
 3. Splits the result into 64x64 tiles.
 4. Writes `politic_*` and `climate_*` tiles.

@@ -12,6 +12,7 @@ import numpy as np
 from PIL import Image
 
 from world_config import (
+    BACKGROUND_COLOR,
     CLIMATE,
     CLIMATE_LEGEND,
     LOCATIONS_OUT,
@@ -32,9 +33,12 @@ Image.MAX_IMAGE_PIXELS = None
 def pad_transparent(image: Image.Image) -> Image.Image:
     if image.size != SOURCE_SIZE:
         raise SystemExit(f"Unexpected source size {image.size}")
-    padded = Image.new("RGBA", TARGET_SIZE, (0, 0, 0, 0))
+    padded = Image.new("RGBA", TARGET_SIZE, (*BACKGROUND_COLOR, 255))
     padded.paste(image.convert("RGBA"), (0, 0))
     return padded
+
+def is_background(rgb: np.ndarray) -> np.ndarray:
+    return np.all(rgb == np.array(BACKGROUND_COLOR, dtype=np.uint8), axis=2)
 
 
 def color_key(pixel: tuple[int, int, int]) -> str:
@@ -66,7 +70,7 @@ def write_tiles(
             x * TILE_DIM : (x + 1) * TILE_DIM,
         ]
         rgb = tile[:, :, :3]
-        water = tile[:, :, 3] == 0
+        water = (tile[:, :, 3] == 0) | is_background(rgb)
 
         flat = rgb.reshape(-1, 3)
         keys = (

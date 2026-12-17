@@ -9,11 +9,11 @@ from pathlib import Path
 
 from PIL import Image
 
-from world_config import CLIMATE, POLITICAL, SOURCE_SIZE, TARGET_SIZE, WORK
+from world_config import BACKGROUND_COLOR, CLIMATE, POLITICAL, SOURCE_SIZE, TARGET_SIZE, WORK
 
 Image.MAX_IMAGE_PIXELS = None
 
-PAD_COLOR = (0, 0, 0, 0)
+PAD_COLOR = (*BACKGROUND_COLOR, 255)
 
 SOURCES = {
     "political": POLITICAL,
