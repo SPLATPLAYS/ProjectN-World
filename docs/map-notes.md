@@ -2,9 +2,9 @@
 
 ## Source maps
 
-- Political: `source/political/new_political.png`, 6460×4992 RGBA
-- Climate: `source/climate/New_Biomes.png`, 6460×4992 RGBA
-- Heightmap: `source/heightmap/HoN_Tamriel_v3.png`, 6460×4992 RGBA
+- Political: `source/political/new_political.png`, 27000×13500 RGBA
+- Climate: `source/climate/New_Biomes.png`, 27000×13500 RGBA
+- Heightmap: `source/heightmap/HoN_Tamriel_v3.png`, 27000×13500 RGBA
 
 The heightmap uses RGB grayscale for elevation and alpha for the land mask. Its land mask overlaps the political map by approximately 99.2%, so all three are treated as an aligned set.
 
@@ -15,21 +15,21 @@ Height values should be preserved rather than normalised to the full 0–255 ran
 Target:
 
 ```text
-6464 × 4992 map pixels
-101 × 78 tiles of 64×64
+27008 × 13504 map pixels
+422 × 211 tiles of 64×64
 ```
 
-The source is 6460 pixels wide. The build pads 4 pixels of ocean on the right so the world divides evenly into 64×64 tiles.
+The source is 27000 pixels wide. The build pads 8 pixels of ocean on the right so the world divides evenly into 64×64 tiles.
 
-This padding is a runtime chunking decision, not a map-content decision. The source maps remain 6460×4992.
+This padding is a runtime chunking decision, not a map-content decision. The source maps remain 27000×13500.
 
 ## Current test world
 
 The current build target uses:
 
 ```text
-6464 × 4992 map pixels
-101 × 78 tiles
+27008 × 13504 map pixels
+422 × 211 tiles
 ```
 
 
@@ -59,7 +59,7 @@ The build step then writes each region ID into the encoded `politic_*` tiles.
 
 ## Heightmap build
 
-`tools/import_heightmap.py` pads the 6460×4992 source to 6464×4992, fills
+`tools/import_heightmap.py` pads the 27000×13500 source to 27008×13504, fills
 enclosed holes, closes small coastal disagreements with the political map, and
 writes `woods`/`woodsLarge` tiles.
 
@@ -77,7 +77,7 @@ stats, and shaded preview are written under `work/`.
 
 ```text
 source maps
-    -> pad to 6464×4992
+    -> pad to 27008×13504
     -> palette mapping
     -> generate politic_* and climate_* tiles
     -> generate placeholder heightmap (temporary)
