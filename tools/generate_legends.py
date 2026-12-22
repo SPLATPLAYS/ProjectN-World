@@ -30,14 +30,14 @@ CLIMATE_OUT = ROOT / "source" / "climate" / "climate_legend.csv"
 # Provisional mapping for the simplified nine-colour biome source. These names
 # can be edited without changing tile encoding.
 CLIMATE_MAP = {
-    (0xbe, 0xa7, 0x8f): ("Desert", 224),
+    (0xbe, 0xa7, 0x8f): ("Steppes", 232),
     (0x00, 0xbe, 0x01): ("Woodlands", 231),
     (0x75, 0x9b, 0x8e): ("Swamp", 228),
     (0xc0, 0x8f, 0xbf): ("Mountain", 226),
     (0x00, 0x98, 0x19): ("Rainforest", 227),
     (0xe6, 0xc3, 0xe6): ("MountainWoods", 230),
-    (0xd9, 0xd9, 0xd9): ("Steppes", 232),
-    (0xff, 0xff, 0xff): ("Subtropical", 229),
+    (0xd9, 0xd9, 0xd9): ("Subtropical", 229),
+    (0xff, 0xff, 0xff): ("Desert", 224),
     (0xb4, 0xb4, 0xb4): ("Maquis", 233),
 }
 
