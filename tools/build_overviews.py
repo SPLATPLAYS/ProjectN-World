@@ -52,6 +52,12 @@ def map_colors(pixels: np.ndarray, lookup: dict[int, int], default: int) -> np.n
 
 
 def resize_values(values: np.ndarray, mode: str, fill: int) -> np.ndarray:
+    # Region IDs can exceed 255; keep 16-bit values through nearest resampling
+    # so encode_politic() does not receive IDs truncated modulo 256.
+    if values.size and int(values.max()) > 255:
+        image = Image.fromarray(values.astype(np.uint16))
+        resized = image.resize((WIDTH, HEIGHT), Image.Resampling.NEAREST)
+        return np.asarray(resized, dtype=np.uint16)
     image = Image.fromarray(values.astype(np.uint8), mode="L")
     resized = image.resize((WIDTH, HEIGHT), Image.Resampling.NEAREST)
     return np.asarray(resized, dtype=np.uint8)
